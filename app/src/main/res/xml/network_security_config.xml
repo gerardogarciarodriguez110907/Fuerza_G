@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 9+ bloquea HTTP sin cifrar por defecto. El backend de pruebas corre en
+    http://localhost:8080 (o 10.0.2.2 desde el emulador / IP de la PC en red local),
+    por eso se permite tráfico en texto plano. En producción se debe usar HTTPS.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
