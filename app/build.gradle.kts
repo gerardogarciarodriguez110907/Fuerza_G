@@ -40,6 +40,10 @@ android {
         compose = true
         buildConfig = true
     }
+    testOptions {
+        // Las pruebas locales usan clases que llaman a android.util.Log.
+        unitTests.isReturnDefaultValues = true
+    }
 }
 
 dependencies {
